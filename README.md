@@ -1,5 +1,7 @@
 # Chatbots y mensajería para negocios: cuál usar según tu canal (2026)
 
+![Comparativa 2026 — TonyCiencia](banner.png)
+
 WhatsApp, Instagram, SMS y el chat de tu propio sitio web no son el mismo canal disfrazado de cuatro formas distintas — son cuatro conversaciones diferentes, con expectativas de respuesta y herramientas distintas por detrás. La confusión más común acá es comprar una sola herramienta "de chat" y descubrir seis meses después que no cubre ni la mitad de por dónde te escriben los clientes.
 
 Esta comparativa está organizada por canal, no por feature. Andá directo a la sección de donde vive tu cliente.
